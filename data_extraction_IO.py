@@ -109,9 +109,9 @@ for table in TABLES:
 import shutil
 from pathlib import Path
 
-TEMP_DIR   = Path("/Users/clementhennet/Documents/PSE/IO/Project/Datasets/raw_downloads")
-MARKET_DIR = Path("/Users/clementhennet/Documents/PSE/IO/Project/Datasets/Market_Data")
-TICKET_DIR = Path("/Users/clementhennet/Documents/PSE/IO/Project/Datasets/Ticket_Data")
+TEMP_DIR   = Path("/Users/.../Project/Datasets/raw_downloads")
+MARKET_DIR = Path("/Users/.../Project/Datasets/Market_Data")
+TICKET_DIR = Path("/Users/.../Project/Datasets/Ticket_Data")
 
 MARKET_DIR.mkdir(exist_ok=True)
 
